@@ -136,6 +136,12 @@ async function sendOrder() {
         return;
     }
 
+    // ✅ Désactiver le bouton pendant l'envoi
+    const checkoutBtn = document.querySelector('.btn-checkout');
+    const originalText = checkoutBtn.innerHTML;
+    checkoutBtn.disabled = true;
+    checkoutBtn.textContent = "Traitement...";
+
     // 1. Préparation de la chaîne de texte listant les articles commandés
     let listArticles = "";
     let total = 0;
@@ -183,10 +189,14 @@ async function sendOrder() {
             document.getElementById('cust-phone').value = '';
             toggleCart(); // Referme la barre latérale
         } else {
-            alert("Erreur lors de la validation de la commande. Veuillez réessayer.");
+            alert("Erreur : " + (result.error || "Impossible de valider la commande"));
         }
     } catch (err) {
         console.error("Erreur d'infrastructure :", err);
         alert("Impossible de joindre le serveur. Vérifiez votre connexion.");
+    } finally {
+        // ✅ Réactiver le bouton
+        checkoutBtn.disabled = false;
+        checkoutBtn.innerHTML = originalText;
     }
 }
