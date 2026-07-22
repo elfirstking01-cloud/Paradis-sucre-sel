@@ -1,0 +1,8 @@
+paradis-sucre-sel/
+├── public/
+│   ├── index.html       (Le fichier de structure HTML épuré)
+│   ├── style.css        (Le design moderne et responsive)
+│   └── app.js           (La logique du panier, des formulaires et de l'envoi API)
+├── server.js            (Le serveur Node.js / Express + SQLite)
+├── .gitignore           (Fichier essentiel pour ne pas envoyer les fichiers inutiles sur GitHub)
+└── package.json         (Fichier de configuration des dépendances Node.js)

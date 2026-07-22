@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paradis du Sucre & Sel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-fire-burner"></i>
+            <a href="#Paradis"><span>Paradis Sucre & Sel</span></a>
+        </div>
+        <nav>
+            <a href="#combos">Combos</a>
+            <a href="#sales">Salé</a>
+            <a href="#sucres">Sucré</a>
+            <a href="#boissons">Boissons</a>
+        </nav>
+        <div class="cart-icon" onclick="toggleCart()">
+            <i class="fa-solid fa-basket-shopping"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section id="Paradis" class="hero">
+        <h1>Commandez vos plaisirs salés et sucrés en quelques clics</h1>
+        <p>Des produits frais, des combos généreux et des crêpes sur mesure !</p>
+        <a href="#combos" class="btn-hero">Voir la carte</a>
+    </section>
+
+    <div class="main-container">
+        
+        <main class="menu-section">
+
+            <section id="combos" class="menu-category">
+                <h2 class="category-title"><i class="fa-solid fa-utensils"></i> Food Combos <span class="subtitle">(Sans dessert - Accompagné de frites & boisson)</span></h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <h3>Menu 1</h3>
+                        <p class="description">Hot Dog + Frites + Boisson</p>
+                        <span class="price">2500 F</span>
+                        <button class="btn-add" onclick="addToCart('Menu 1 (Hot Dog, Frites, Boisson)', 2500)">Ajouter au panier</button>
+                    </div>
+                    <div class="product-card">
+                        <h3>Menu 2</h3>
+                        <p class="description">Shawarma Viande + Frites + Boisson</p>
+                        <span class="price">2500 F</span>
+                        <button class="btn-add" onclick="addToCart('Menu 2 (Shawarma Viande, Frites, Boisson)', 2500)">Ajouter au panier</button>
+                    </div>
+                    <div class="product-card">
+                        <h3>Menu 3</h3>
+                        <p class="description">Shawarma Poulet + Frites + Boisson</p>
+                        <span class="price">2500 F</span>
+                        <button class="btn-add" onclick="addToCart('Menu 3 (Shawarma Poulet, Frites, Boisson)', 2500)">Ajouter au panier</button>
+                    </div>
+                    <div class="product-card">
+                        <h3>Menu 4</h3>
+                        <p class="description">Burger + Frites + Boisson</p>
+                        <span class="price">3000 F</span>
+                        <button class="btn-add" onclick="addToCart('Menu 4 (Burger, Frites, Boisson)', 3000)">Ajouter au panier</button>
+                    </div>
+                    <div class="product-card">
+                        <h3>Menu 5</h3>
+                        <p class="description">Tacos Viande + Frites + Boisson</p>
+                        <span class="price">4000 F</span>
+                        <button class="btn-add" onclick="addToCart('Menu 5 (Tacos Viande, Frites, Boisson)', 4000)">Ajouter au panier</button>
+                    </div>
+                    <div class="product-card">
+                        <h3>Menu 6</h3>
+                        <p class="description">Tacos Saucisse + Frites + Boisson</p>
+                        <span class="price">4000 F</span>
+                        <button class="btn-add" onclick="addToCart('Menu 6 (Tacos Saucisse, Frites, Boisson)', 4000)">Ajouter au panier</button>
+                    </div>
+                    <div class="product-card">
+                        <h3>Menu 7</h3>
+                        <p class="description">Tacos Poulet + Frites + Boisson</p>
+                        <span class="price">4500 F</span>
+                        <button class="btn-add" onclick="addToCart('Menu 7 (Tacos Poulet, Frites, Boisson)', 4500)">Ajouter au panier</button>
+                    </div>
+                    <div class="product-card">
+                        <h3>Menu 8</h3>
+                        <p class="description">Tacos Tenders + Frites + Boisson</p>
+                        <span class="price">4500 F</span>
+                        <button class="btn-add" onclick="addToCart('Menu 8 (Tacos Tenders, Frites, Boisson)', 4500)">Ajouter au panier</button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="sales" class="menu-category">
+                <h2 class="category-title"><i class="fa-solid fa-hamburger"></i> Côté Salé</h2>
+                
+                <div class="products-grid">
+                    <div class="product-card">
+                        <h3>Croque-monsieur</h3>
+                        <span class="price">1500 F</span>
+                        <button class="btn-add" onclick="addToCart('Croque-monsieur', 1500)">Ajouter au panier</button>
+                    </div>
+                    <div class="product-card">
+                        <h3>Croque-madame</h3>
+                        <span class="price">1700 F</span>
+                        <button class="btn-add" onclick="addToCart('Croque-madame', 1700)">Ajouter au panier</button>
+                    </div>
+                    <div class="product-card">
+                        <h3>Sandwich à la SS</h3>
+                        <span class="price">2000 F</span>
+                        <button class="btn-add" onclick="addToCart('Sandwich à la SS', 2000)">Ajouter au panier</button>
+                    </div>
+                    <div class="product-card">
+                        <h3>Shawarma Poulet</h3>
+                        <span class="price">1000 F</span>
+                        <button class="btn-add" onclick="addToCart('Shawarma Poulet', 1000)">Ajouter au panier</button>
+                    </div>
+                    <div class="product-card">
+                        <h3>Shawarma Viande</h3>
+                        <span class="price">1000 F</span>
+                        <button class="btn-add" onclick="addToCart('Shawarma Viande', 1000)">Ajouter au panier</button>
+                    </div>
+                    <div class="product-card">
+                        <h3>Hot Dog</h3>
+                        <span class="price">1000 F</span>
+                        <button class="btn-add" onclick="addToCart('Hot Dog', 1000)">Ajouter au panier</button>
+                    </div>
+                    <div class="product-card">
+                        <h3>Burger</h3>
+                        <span class="price">1500 F</span>
+                        <button class="btn-add" onclick="addToCart('Burger', 1500)">Ajouter au panier</button>
+                    </div>
+                    <div class="product-card">
+                        <h3>Riz Poulet</h3>
+                        <span class="price">1500 F</span>
+                        <button class="btn-add" onclick="addToCart('Riz Poulet', 1500)">Ajouter au panier</button>
+                    </div>
+                </div>
+
+                <h3 class="subcategory-title">Tacos & Finger Food</h3>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <h3>Tacos Viande (Simple/XXL)</h3>
+                        <span class="price">2500 F / 3500 F</span>
+                        <div class="flex-buttons">
+                            <button class="btn-add-sm" onclick="addToCart('Tacos Viande (Simple)', 2500)">Simple</button>
+                            <button class="btn-add-sm" onclick="addToCart('Tacos Viande (XXL)', 3500)">XXL</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <h3>Tacos Poulet (Simple/XXL)</h3>
+                        <span class="price">3000 F / 4000 F</span>
+                        <div class="flex-buttons">
+                            <button class="btn-add-sm" onclick="addToCart('Tacos Poulet (Simple)', 3000)">Simple</button>
+                            <button class="btn-add-sm" onclick="addToCart('Tacos Poulet (XXL)', 4000)">XXL</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <h3>Tacos Tenders (Simple/XXL)</h3>
+                        <span class="price">3000 F / 4000 F</span>
+                        <div class="flex-buttons">
+                            <button class="btn-add-sm" onclick="addToCart('Tacos Tenders (Simple)', 3000)">Simple</button>
+                            <button class="btn-add-sm" onclick="addToCart('Tacos Tenders (XXL)', 4000)">XXL</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <h3>Nuggets (x4 / x8 / x12)</h3>
+                        <div class="flex-buttons">
+                            <button class="btn-add-sm" onclick="addToCart('Nuggets x4', 1000)">x4 (1000F)</button>
+                            <button class="btn-add-sm" onclick="addToCart('Nuggets x8', 2000)">x8 (2000F)</button>
+                            <button class="btn-add-sm" onclick="addToCart('Nuggets x12', 3000)">x12 (3000F)</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <h3>Wings (x4 / x8 / x10)</h3>
+                        <div class="flex-buttons">
+                            <button class="btn-add-sm" onclick="addToCart('Wings x4', 1000)">x4 (1000F)</button>
+                            <button class="btn-add-sm" onclick="addToCart('Wings x8', 2000)">x8 (2000F)</button>
+                            <button class="btn-add-sm" onclick="addToCart('Wings x10', 2500)">x10 (2500F)</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <h3>Saucisses (x5 / x10 / x20)</h3>
+                        <div class="flex-buttons">
+                            <button class="btn-add-sm" onclick="addToCart('Saucisses x5', 500)">x5 (500F)</button>
+                            <button class="btn-add-sm" onclick="addToCart('Saucisses x10', 1000)">x10 (1000F)</button>
+                            <button class="btn-add-sm" onclick="addToCart('Saucisses x20', 2000)">x20 (2000F)</button>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="subcategory-title">Accompagnements</h3>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <h3>Frites</h3>
+                        <span class="price">1000 F / 1500 F / 2000 F</span>
+                        <div class="flex-buttons">
+                            <button class="btn-add-sm" onclick="addToCart('Frites (Petite)', 1000)">1000 F</button>
+                            <button class="btn-add-sm" onclick="addToCart('Frites (Moyenne)', 1500)">1500 F</button>
+                            <button class="btn-add-sm" onclick="addToCart('Frites (Grande)', 2000)">2000 F</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <h3>Alloco</h3>
+                        <span class="price">1000 F</span>
+                        <button class="btn-add" onclick="addToCart('Alloco', 1000)">Ajouter</button>
+                    </div>
+                    <div class="product-card">
+                        <h3>Salade</h3>
+                        <span class="price">1000 F</span>
+                        <button class="btn-add" onclick="addToCart('Salade', 1000)">Ajouter</button>
+                    </div>
+                </div>
+
+                <div class="custom-builder">
+                    <h3><i class="fa-solid fa-mortar-pestle"></i> Créez votre Crêpe Salée (3000 F)</h3>
+                    <p class="subtitle-custom">Choisissez exactement un élément dans chaque bloc :</p>
+                    <form id="crepe-salee-form">
+                        <div class="builder-grid">
+                            <div class="builder-col">
+                                <h4>1. Base</h4>
+                                <label><input type="radio" name="salee-base" value="Jambon de dinde" checked> Jambon de dinde</label>
+                                <label><input type="radio" name="salee-base" value="Kebab"> Kebab</label>
+                                <label><input type="radio" name="salee-base" value="Emincé de poulet"> Emincé de poulet</label>
+                                <label><input type="radio" name="salee-base" value="Nuggets"> Nuggets</label>
+                            </div>
+                            <div class="builder-col">
+                                <h4>2. Fromage</h4>
+                                <label><input type="radio" name="salee-fromage" value="Cheddar" checked> Cheddar</label>
+                                <label><input type="radio" name="salee-fromage" value="Emmental"> Emmental</label>
+                            </div>
+                            <div class="builder-col">
+                                <h4>3. Garniture</h4>
+                                <label><input type="radio" name="salee-garniture" value="Champignon" checked> Champignon</label>
+                                <label><input type="radio" name="salee-garniture" value="Cornichon"> Cornichon</label>
+                                <label><input type="radio" name="salee-garniture" value="Oeuf"> Oeuf</label>
+                                <label><input type="radio" name="salee-garniture" value="Oignon"> Oignon</label>
+                                <label><input type="radio" name="salee-garniture" value="Tomate"> Tomate</label>
+                                <label><input type="radio" name="salee-garniture" value="Salade"> Salade</label>
+                            </div>
+                            <div class="builder-col">
+                                <h4>4. Sauce</h4>
+                                <label><input type="radio" name="salee-sauce" value="Algérienne" checked> Algérienne</label>
+                                <label><input type="radio" name="salee-sauce" value="Andalouse"> Andalouse</label>
+                                <label><input type="radio" name="salee-sauce" value="Blanche"> Blanche</label>
+                                <label><input type="radio" name="salee-sauce" value="Barbecue"> Barbecue</label>
+                                <label><input type="radio" name="salee-sauce" value="Biggy"> Biggy</label>
+                                <label><input type="radio" name="salee-sauce" value="Poivre"> Poivre</label>
+                                <label><input type="radio" name="salee-sauce" value="Samouraï"> Samouraï</label>
+                                <label><input type="radio" name="salee-sauce" value="Mayonnaise"> Mayonnaise</label>
+                                <label><input type="radio" name="salee-sauce" value="Piment"> Piment</label>
+                            </div>
+                        </div>
+                        <button type="button" class="btn-build" onclick="addCustomCrepeSalee()">Ajouter la Crêpe Salée (3000 F)</button>
+                    </form>
+                </div>
+            </section>
+
+            <section id="sucres" class="menu-category">
+                <h2 class="category-title"><i class="fa-solid fa-cookie-bite"></i> Côté Sucré</h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <h3>Crêpe au sucre</h3>
+                        <span class="price">2000 F</span>
+                        <button class="btn-add" onclick="addToCart('Crêpe au sucre', 2000)">Ajouter</button>
+                    </div>
+                    <div class="product-card">
+                        <h3>Crêpe au miel</h3>
+                        <span class="price">2000 F</span>
+                        <button class="btn-add" onclick="addToCart('Crêpe au miel', 2000)">Ajouter</button>
+                    </div>
+                    <div class="product-card">
+                        <h3>Gaufre au sucre</h3>
+                        <span class="price">2000 F</span>
+                        <button class="btn-add" onclick="addToCart('Gaufre au sucre', 2000)">Ajouter</button>
+                    </div>
+                    <div class="product-card">
+                        <h3>Gaufre au miel</h3>
+                        <span class="price">2000 F</span>
+                        <button class="btn-add" onclick="addToCart('Gaufre au miel', 2000)">Ajouter</button>
+                    </div>
+                </div>
+
+                <div class="custom-builder">
+                    <h3><i class="fa-solid fa-ice-cream"></i> Composez votre Crêpe ou Gaufre (2500 F)</h3>
+                    <p class="subtitle-custom">Sélectionnez la base puis <strong>exactement deux ingrédients</strong> :</p>
+                    <form id="sucre-custom-form">
+                        <div class="base-selection">
+                            <label><input type="radio" name="sucre-base" value="Crêpe Composée" checked> Base Crêpe</label>
+                            <label><input type="radio" name="sucre-base" value="Gaufre Composée"> Base Gaufre</label>
+                        </div>
+                        <div class="ingredients-selection">
+                            <label><input type="checkbox" name="sucre-ing" value="Nutella" onclick="limitCheckbox(this, 2)"> Nutella</label>
+                            <label><input type="checkbox" name="sucre-ing" value="Kinder Bueno" onclick="limitCheckbox(this, 2)"> Kinder Bueno</label>
+                            <label><input type="checkbox" name="sucre-ing" value="Kinder Maxi" onclick="limitCheckbox(this, 2)"> Kinder Maxi</label>
+                            <label><input type="checkbox" name="sucre-ing" value="Kinder Schoko-Bons" onclick="limitCheckbox(this, 2)"> Kinder Schoko-Bons</label>
+                            <label><input type="checkbox" name="sucre-ing" value="Daim" onclick="limitCheckbox(this, 2)"> Daim</label>
+                            <label><input type="checkbox" name="sucre-ing" value="Oreo" onclick="limitCheckbox(this, 2)"> Oreo</label>
+                            <label><input type="checkbox" name="sucre-ing" value="Coulis caramel" onclick="limitCheckbox(this, 2)"> Coulis caramel</label>
+                            <label><input type="checkbox" name="sucre-ing" value="Pâte speculoos" onclick="limitCheckbox(this, 2)"> Pâte speculoos</label>
+                            <label><input type="checkbox" name="sucre-ing" value="Biscuit speculoos" onclick="limitCheckbox(this, 2)"> Biscuit speculoos</label>
+                        </div>
+                        <button type="button" class="btn-build" onclick="addCustomSucre()">Ajouter au panier (2500 F)</button>
+                    </form>
+                </div>
+
+                <h3 id="boissons" class="subcategory-title">Boissons Chaudes</h3>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <h3>Thé</h3>
+                        <span class="price">1000 F</span>
+                        <button class="btn-add" onclick="addToCart('Thé', 1000)">Ajouter</button>
+                    </div>
+                    <div class="product-card">
+                        <h3>Expresso</h3>
+                        <span class="price">1500 F</span>
+                        <button class="btn-add" onclick="addToCart('Expresso', 1500)">Ajouter</button>
+                    </div>
+                    <div class="product-card">
+                        <h3>Expresso allongé</h3>
+                        <span class="price">2000 F</span>
+                        <button class="btn-add" onclick="addToCart('Expresso allongé', 2000)">Ajouter</button>
+                    </div>
+                    <div class="product-card">
+                        <h3>Café au lait</h3>
+                        <span class="price">2000 F</span>
+                        <button class="btn-add" onclick="addToCart('Café au lait', 2000)">Ajouter</button>
+                    </div>
+                    <div class="product-card">
+                        <h3>Café latté</h3>
+                        <span class="price">2500 F</span>
+                        <button class="btn-add" onclick="addToCart('Café latté', 2500)">Ajouter</button>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <aside id="sidebar-cart" class="cart-sidebar">
+            <div class="cart-header">
+                <h2>Votre Panier</h2>
+                <button class="close-cart" onclick="toggleCart()">&times;</button>
+            </div>
+            
+            <div id="cart-items" class="cart-items-container">
+                <p class="empty-message">Votre panier est encore vide.</p>
+            </div>
+
+            <div class="cart-footer">
+                <div class="total-row">
+                    <span>Total:</span>
+                    <span id="cart-total">0 F</span>
+                </div>
+                <div class="customer-info">
+                    <input type="text" id="cust-name" placeholder="Votre nom complet" required>
+                    <input type="tel" id="cust-phone" placeholder="Votre numéro de téléphone" required>
+                </div>
+                <button class="btn-checkout" onclick="sendOrder()">
+                    <i class="fa-brands fa-whatsapp"></i> Valider et Envoyer
+                </button>
+            </div>
+        </aside>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
